@@ -1,5 +1,3 @@
-# delivery-delay-prediction
-E-commerce delivery delay prediction using machine learning
 # 배송 지연 예측 프로젝트
 
 ## 1. 프로젝트 소개
